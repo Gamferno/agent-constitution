@@ -1,8 +1,8 @@
-# Agent Constitution v2.0 - Multi-Agent Governance System
+# Agent Constitution - Multi-Agent Governance System
 
 ## 🎯 Overview
 
-The Agent Constitution has been upgraded from a simple self-amending agent into a **multi-agent governance system** with advanced learning capabilities. The system now features:
+Agent Constitution is a **multi-agent governance system** where an AI agent maintains and evolves its own constitution through human-approved Pull Requests. The system features:
 
 - **Multi-Agent Architecture**: Specialized agents for different responsibilities
 - **Rejection-Based Learning**: Learns from both accepted AND rejected proposals
@@ -294,7 +294,7 @@ agent-constitution/
 │   ├── sample-normal.js       # Normal case test sample
 │   ├── sample-edge.js         # Edge case test sample
 │   └── sample-pass.js         # Passing test sample
-├── index.js                   # Main entry point (v2.0)
+├── index.js                   # Main entry point
 ├── audit.js                   # Audit CLI command
 ├── sync-prs.js               # PR sync CLI command
 ├── demo.sh                    # Interactive demo script
@@ -349,36 +349,7 @@ ReviewerAgent → ConstitutionAgent → LearningSystem → PRManager
 
 ---
 
-## 🏆 Hackathon-Ready Features
 
-### 1. Self-Governing AI
-- ✅ Laws (RULES.md)
-- ✅ Proposal system (PRs)
-- ✅ Memory of decisions (amendment log)
-- ✅ Ability to improve governance (multi-agent validation)
-
-### 2. Learning from Humans
-- ✅ Tracks both acceptance AND rejection
-- ✅ Extracts reasons from PR comments
-- ✅ Warns before repeating mistakes
-
-### 3. Quality Assurance
-- ✅ Multi-layer validation
-- ✅ Duplicate detection
-- ✅ Conflict checking
-- ✅ Periodic audits
-
-### 4. Transparency
-- ✅ Every decision is traceable
-- ✅ Complete context in every PR
-- ✅ Structured, parseable logs
-
-### 5. UI-Ready Data
-- ✅ Structured amendment log (table format)
-- ✅ Timestamps and IDs
-- ✅ Easy to parse for dashboards
-
----
 
 ## 🔧 Configuration
 
@@ -418,7 +389,6 @@ skills:
   - rule-audit
   - rejection-learning
 tags:
-  - hackathon
   - governance
   - multi-agent
   - self-amending
@@ -480,7 +450,7 @@ Potential additions for even more impact:
 
 ## 🎬 Demo Flow
 
-**Perfect for a hackathon demo:**
+**Demo flow:**
 
 1. Run the interactive demo: `./demo.sh`
 2. **Step 1**: Show normal case → existing rules catch issues
@@ -492,8 +462,6 @@ Potential additions for even more impact:
 8. Simulate rejection → run sync → show learning: `npm run sync`
 9. Validate GitAgent compliance: `./test-gitagent.sh`
 
-**Key message**: "This isn't just a code reviewer. It's a self-governing AI with laws, proposals, memory, and the ability to learn from human feedback. And it's fully GitAgent-compliant for interoperability."
-
 ---
 
 ## 📝 License
@@ -502,4 +470,4 @@ MIT
 
 ---
 
-Built with ❤️ for hackathons and real-world AI governance
+Built for real-world AI governance and transparent self-amendment
