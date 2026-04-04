@@ -1,0 +1,13 @@
+name: self-amendment
+description: "Create GitHub PRs to propose new constitutional rules"
+version: 2.0.0
+inputs:
+  - name: edge_case
+    description: "Description of the edge case"
+    type: string
+    required: true
+  - name: proposed_rule
+    description: "The proposed new rule"
+    type: string
+    required: true
+entrypoint: ../../lib/PRManager.js

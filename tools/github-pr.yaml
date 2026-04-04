@@ -1,0 +1,30 @@
+name: create-github-pr
+description: "Creates a GitHub Pull Request on the agent's own repository"
+input_schema:
+  type: object
+  required: [branch, title, body, base, files]
+  properties:
+    branch:
+      type: string
+      description: "Name of the new branch to create (e.g. amendment/R-005-async-patterns)"
+    title:
+      type: string
+      description: "PR title"
+    body:
+      type: string
+      description: "Full PR description including edge case, proposed rule, and reasoning"
+    base:
+      type: string
+      description: "Base branch to merge into (default: main)"
+      default: "main"
+    files:
+      type: array
+      description: "Files to commit on the new branch"
+      items:
+        type: object
+        required: [path, content]
+        properties:
+          path:
+            type: string
+          content:
+            type: string

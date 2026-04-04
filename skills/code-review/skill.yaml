@@ -1,0 +1,19 @@
+name: code-review
+description: "Review submitted code against RULES.md and return structured feedback"
+version: 2.0.0
+inputs:
+  - name: file_path
+    description: "Path to the file to review"
+    type: string
+    required: true
+outputs:
+  - name: result
+    description: "Code review result (PASS/FAIL/REQUIRES_AMENDMENT)"
+    type: string
+  - name: issues
+    description: "List of issues found"
+    type: array
+  - name: edge_cases
+    description: "Edge cases detected that require new rules"
+    type: array
+entrypoint: ../../index.js

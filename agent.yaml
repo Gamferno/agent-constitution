@@ -1,0 +1,20 @@
+spec_version: "0.1.0"
+name: agent-constitution
+version: 2.0.0
+description: "A multi-agent governance system that reviews code, validates constitutional amendments, learns from rejections, and maintains rule quality through periodic audits."
+model:
+  preferred: anthropic:claude-sonnet-4-5-20250929
+skills:
+  - code-review
+  - self-amendment
+  - constitution-validation
+  - rule-audit
+  - rejection-learning
+tags:
+  - hackathon
+  - governance
+  - multi-agent
+  - self-amending
+  - git-native
+  - learning
+  - ai-safety

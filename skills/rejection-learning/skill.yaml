@@ -1,0 +1,12 @@
+name: rejection-learning
+description: "Sync PR statuses from GitHub and learn from rejection patterns"
+version: 2.0.0
+inputs: []
+outputs:
+  - name: synced_prs
+    description: "Number of PRs synced"
+    type: number
+  - name: rejections_found
+    description: "Number of rejections analyzed"
+    type: number
+entrypoint: ../../sync-prs.js

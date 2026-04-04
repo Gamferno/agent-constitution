@@ -1,0 +1,37 @@
+{
+  "name": "agent-constitution",
+  "version": "2.0.0",
+  "description": "A multi-agent governance system with rejection-based learning and constitutional validation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "review": "node index.js",
+    "audit": "node audit.js",
+    "sync": "node sync-prs.js",
+    "gitagent:info": "gitagent info",
+    "gitagent:validate": "gitagent validate",
+    "gitagent:run:review": "gitagent run code-review",
+    "gitagent:run:audit": "gitagent run rule-audit",
+    "gitagent:run:sync": "gitagent run rejection-learning",
+    "gitclaw": "gitclaw"
+  },
+  "keywords": [
+    "gitagent",
+    "ai-governance",
+    "self-amending",
+    "code-review"
+  ],
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@octokit/rest": "^20.0.2",
+    "dotenv": "^16.3.1",
+    "gitclaw": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@open-gitagent/gitagent": "^0.1.9"
+  }
+}

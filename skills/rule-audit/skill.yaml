@@ -1,0 +1,12 @@
+name: rule-audit
+description: "Audit all rules in RULES.md for quality, redundancy, and conflicts"
+version: 2.0.0
+inputs: []
+outputs:
+  - name: report
+    description: "Audit report with findings"
+    type: string
+  - name: issues_count
+    description: "Number of issues found"
+    type: number
+entrypoint: ../../audit.js

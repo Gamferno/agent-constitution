@@ -1,0 +1,9 @@
+name: constitution-validation
+description: "Validate proposed rules before creating PRs"
+version: 2.0.0
+inputs:
+  - name: proposed_rule
+    description: "Rule to validate"
+    type: string
+    required: true
+entrypoint: ../../agents/ConstitutionAgent.js
