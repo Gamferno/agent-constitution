@@ -68,6 +68,18 @@ npx gitagent info        # Show agent capabilities
 npm run review samples/sample-edge.js  # Trigger an amendment
 ```
 
+### Optional: GitClaw Integration
+
+GitClaw is an optional dependency for advanced Git operations. It may fail to install on some systems due to native dependencies. The core functionality works without it.
+
+```bash
+# If you want to use GitClaw features:
+npm install gitclaw --save-optional
+
+# Then you can use:
+npm run gitclaw
+```
+
 ---
 
 ## 💡 How It Works
