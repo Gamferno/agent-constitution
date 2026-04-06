@@ -58,3 +58,8 @@ All third-party dependencies must be locked to specific versions in package.json
 ### R-010: Code Comments
 
 Functions with complex business logic must include comments explaining the "why", not just the "what". Absence of explanatory comments for non-obvious code is a suggestion.
+
+### R-011: Validation
+
+R-011: Input Validation (General)
+All public functions or functions handling external input must validate input parameters for type, format, and range correctness. Absence of explicit general input validation is a suggestion.
