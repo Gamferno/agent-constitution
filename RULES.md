@@ -58,3 +58,8 @@ All third-party dependencies must be locked to specific versions in package.json
 ### R-010: Code Comments
 
 Functions with complex business logic must include comments explaining the "why", not just the "what". Absence of explanatory comments for non-obvious code is a suggestion.
+
+### R-011: Validation
+
+R-XXX: Financial Data Validation
+All functions handling financial amounts or sensitive financial parameters (e.g., currency codes, payment tokens) must perform explicit and thorough validation to ensure data integrity and prevent business logic errors. This includes, but is not limited to: checking for positive amounts, validating currency formats against an ISO standard (e.g., ISO 4217), ensuring correct data types and precision for monetary values, and verifying payment method details. Failure to validate critical financial parameters is a blocking issue.
